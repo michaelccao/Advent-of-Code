@@ -1,6 +1,6 @@
 {
     "rust-analyzer.linkedProjects": [
-        "2018/Rust/Cargo.toml",
+        "2026/Rust/Cargo.toml",
     ],
     "terminal.integrated.env.linux": {
         "UV_CACHE_DIR": "/mnt/nvme0/.cache/uv"
